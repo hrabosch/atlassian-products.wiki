@@ -16,3 +16,12 @@ Extract databaseSubsystemContext.xml from the confluence-x.x.x.jar that is in co
        <property name="sessionFactory" ref="sessionFactory"/>
        <property name="defaultTimeout" value="120"/>
 </bean>`
+
+## Database connection pool
+**= 60-80% of the number of threads that will be used in peak time**
+Direct JDBC: confluence.cfg.xml -> `<property name="hibernate.c3p0.max_size">30</property>`
+
+Data source: conf/server.xml -> `<Resource name="jdbc/confluence" auth="Container" type="javax.sql.DataSource" maxActive="50"/>` _For tomcat8 -> maxTotal parameter_
+
+
+Setting HTTP threads: conf\server.xml -> default is 200. `maxThreads="75"`
