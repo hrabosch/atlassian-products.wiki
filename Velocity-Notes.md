@@ -1,5 +1,5 @@
 ## Sample
-`## @param MYNAME:title=MY TITLE|type=MY TYPE|desc=MY DESCRIPTION|required=true|multiple=true|default=MY DEFAULT VALUE`
+`## @param MYNAME:title=MY TITLE|type=MY TYPE|desc=MY DESCRIPTION|required=true|multiple=true|default=MY DEFAULT VALUE|option-showXYZInPlaceholder=true`
 ## Attributes table
 | Attribute name | Description | Required / Recommended / Optional |
 | --- | --- | --- |
@@ -22,3 +22,6 @@ required | Specifies whether the user must enter information for this parameter.
 | date | Confluence accepts this type, but currently treats it in the same way as 'string'. |
 | int | Confluence accepts this type, but treats it in the same way as 'string'. |
 | percentage | Confluence accepts this type, but treats it in the same way as 'string'. |
+
+## Aviable objects
+$action; $i18n; $dateFormatter; $req; $baseUrl; $res; $settingsManager; $generalUtil; $action.remoteUser; $remoteUser; $userAccessor; $permissionHelper; $attachmentManager; $spaceManager
