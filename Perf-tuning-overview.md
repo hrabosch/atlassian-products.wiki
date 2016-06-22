@@ -23,3 +23,8 @@ should be set to the number of rows in the cwd_user table.
 
 **Space permissions by ID cache (com.atlassian.confluence.security.SpacePermission) **
 should be set to the number of space permissions in your deployment (a good rule of thumb is 20 times the number of spaces). You can find the number of space permissions using the query `select count(*) from SPACEPERMISSIONS`.
+
+
+
+***
+[GC tuning guide](https://confluence.atlassian.com/enterprise/garbage-collection-gc-tuning-guide-461504616.html)
