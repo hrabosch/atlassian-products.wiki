@@ -1,0 +1,2 @@
+[EazyBI](https://marketplace.atlassian.com/plugins/com.eazybi.jira.plugins.eazybi-jira/server/overview)
+[Structure](https://marketplace.atlassian.com/plugins/com.almworks.jira.structure/server/overview)
