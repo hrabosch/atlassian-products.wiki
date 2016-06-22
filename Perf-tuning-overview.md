@@ -3,7 +3,7 @@
 
 **Database settings and database conection pool size**
 
-**Caches (For Confluence)**
+## Caches (For Confluence)
 Check the 'effectiveness' versus the 'percent used'. A cache with a low percent used need not have its size lowered; it does not use more memory until the cache is filled.
 
 Cache configurations are stored in `<confluence-home>/shared-home/config/cache-settings-overrides.properties `
@@ -28,3 +28,5 @@ should be set to the number of space permissions in your deployment (a good rule
 
 ***
 [GC tuning guide](https://confluence.atlassian.com/enterprise/garbage-collection-gc-tuning-guide-461504616.html)
+***
+[Proxying Atlassian server applications with Apache HTTP Server](https://confluence.atlassian.com/kb/proxying-atlassian-server-applications-with-apache-http-server-806032611.html)
