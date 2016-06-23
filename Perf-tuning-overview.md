@@ -17,14 +17,12 @@ should be set to at least 20% of the number of content entity objects (pages, co
 **Embedded Crowd Internal User cache (com.atlassian.crowd.model.user.InternalUser)**
 should be set to the number of users you have in the internal directory.  You can discover this number by using the following SQL: `SELECT COUNT(*) FROM cwd_user u JOIN cwd_directory d ON u.directory_id = d.id AND d.directory_name = 'Confluence Internal Directory';`
 
-**Embedded Crowd Users cachecom.atlassian.confluence.user.crowd.CachedCrowdUserDao.USER_CACHE **
+**Embedded Crowd Users cachecom.atlassian.confluence.user.crowd.CachedCrowdUserDao.USER_CACHE**
 should be set to the number of rows in the cwd_user table. 
 `SELECT COUNT(*) FROM cwd_user u;`
 
-**Space permissions by ID cache (com.atlassian.confluence.security.SpacePermission) **
+**Space permissions by ID cache (com.atlassian.confluence.security.SpacePermission)**
 should be set to the number of space permissions in your deployment (a good rule of thumb is 20 times the number of spaces). You can find the number of space permissions using the query `select count(*) from SPACEPERMISSIONS`.
-
-
 
 ***
 [GC tuning guide](https://confluence.atlassian.com/enterprise/garbage-collection-gc-tuning-guide-461504616.html)
