@@ -30,3 +30,8 @@ should be set to the number of space permissions in your deployment (a good rule
 [GC tuning guide](https://confluence.atlassian.com/enterprise/garbage-collection-gc-tuning-guide-461504616.html)
 ***
 [Proxying Atlassian server applications with Apache HTTP Server](https://confluence.atlassian.com/kb/proxying-atlassian-server-applications-with-apache-http-server-806032611.html)
+***
+## Jira Performance tips
+**Index optimisation** is really important. If you receive error like _Lock Timeout Waited 30000 miliseconds_, it is good point to start reindexing.
+
+**Permission checks are expensive** and if you havent allow anonymous access, then Replace jira-users with the 'Anyone' permission.
